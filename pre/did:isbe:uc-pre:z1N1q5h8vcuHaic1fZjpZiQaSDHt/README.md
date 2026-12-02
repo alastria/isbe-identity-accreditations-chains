@@ -10,4 +10,4 @@
   - TAO solo REA: 90b6efea748ec1d8725175d64eac88bb5f069a385075ad6320a46a313f86e229
     - TI solo REA: 0c6919c2f35e4fae53e723c83b038354724269c9adcf440a231c958ceffd6ce0
   - TAO todo junto: 3ebd0892fc46dcd9f6a15148aeb262aa481ae68fb3976ed95d80c0d1b0dfdf0d
-    - TI todo junto: 
+    - TI todo junto: b903cdbb580740c931a7312cb0f3a56cc8b296c90061fec0c0a8472ae46fbb87
